@@ -13,10 +13,10 @@ numConsecutiveRecovery=5
 # SAT
 enablePostZoomFOV=1
 enableMFLOEMCustomization=TRUE
-maxDigitalZoom=20.0
+maxDigitalZoom=60.0
 videoSATSupportedRange=0x0F
 enablePerRequestSync=FALSE
-extendedMaxZoomRatio=10.0
+extendedMaxZoomRatio=60.0
 
 # SAT zoom animation params
 isSwitchAnimationSupported=TRUE
